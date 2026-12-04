@@ -1,0 +1,3 @@
+{ "name": "resume-standardiser", "version": "1.0.0", "private": true,
+  "scripts": { "start": "npx --yes http-server . -p 8080 -c-1", "test": "node tests/run-tests.js" },
+  "devDependencies": { "jszip": "^3.10.1" } }

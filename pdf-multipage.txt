@@ -1,0 +1,40 @@
+PRIYA SHARMA
+Flat 12, Kothrud • Pune, Maharashtra 411038 • priya.sharma@example.com • +91 98765 43210 • linkedin.com/in/priyasharma
+
+EDUCATION
+Symbiosis School of Economics, Pune	Pune, India
+B.Sc. Economics (Honours), CGPA 8.7/10	Jun 2021 – May 2024
+Relevant coursework: Financial Accounting, Corporate Finance, Econometrics
+
+Fergusson College	Pune, India
+Higher Secondary (HSC), Commerce – 92.4%	2021
+
+PROFESSIONAL EXPERIENCE
+Deloitte India	Mumbai, India
+Analyst, Transaction Advisory	Jan 2025 – Present
+• Built discounted cash flow and trading comparables models for 6 mid-market sell-side mandates
+• Prepared information memoranda and management presentations with senior team members
+and supported buyer outreach for two live deals
+
+Kotak Securities	Pune, India
+Summer Intern, Equity Research	May 2023 – Jul 2023
+• Covered 8 consumer stocks and drafted 3 initiation notes
+• Tracked quarterly results and updated earnings models
+
+PROJECTS
+Credit Risk Scorecard
+• Logistic regression on 30,000 loan records using Python; AUC 0.81
+
+POSITIONS OF RESPONSIBILITY
+Finance Club, Symbiosis	Pune, India
+Treasurer	Aug 2022 – Apr 2023
+• Managed an annual budget of INR 4,00,000 across 12 events
+
+CERTIFICATIONS
+CFA Level I candidate, Dec 2025
+NISM Series VIII – Equity Derivatives
+
+SKILLS
+Technical: Excel, Python, Bloomberg Terminal, SQL
+Languages: English, Hindi, Marathi
+Interests: Chess, trekking

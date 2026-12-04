@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume Standardiser</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <h1>Resume Standardiser</h1>
+  <p>Rebuilds any resume in the layout of your master template (<code>2025-template_bullet.docx</code>).</p>
+</header>
+
+<main>
+  <section class="privacy" aria-label="Privacy">
+    <strong>Privacy:</strong> files are read and converted inside your browser. Nothing is uploaded to any AI or OCR service and nothing is saved;
+    closing the tab or pressing “Remove all” discards everything. Only the open-source libraries (and the English OCR language file, a
+    generic model, not your data) are downloaded from public CDNs when the page loads.
+  </section>
+
+  <section class="card">
+    <div id="drop" class="drop" tabindex="0" role="button" aria-label="Choose or drop resume files">
+      <p><strong>Drop resumes here</strong> or click to choose</p>
+      <p class="meta">PDF, DOCX, JPG, PNG · scanned files are read with OCR · multiple files allowed</p>
+    </div>
+    <input id="file" type="file" multiple accept=".pdf,.docx,.jpg,.jpeg,.png" hidden>
+    <div class="bar">
+      <fieldset class="fmt">
+        <legend>Output format</legend>
+        <label><input type="radio" name="fmt" value="docx" checked> DOCX (editable)</label>
+        <label><input type="radio" name="fmt" value="pdf"> PDF</label>
+      </fieldset>
+      <button id="zip" class="pri" disabled>Download all (ZIP)</button>
+      <button id="clear" class="ghost" disabled>Remove all</button>
+    </div>
+    <p id="toast" class="meta" role="status" aria-live="polite"></p>
+  </section>
+
+  <ul id="list" class="list" aria-label="Files"></ul>
+
+  <section id="panel" class="card" hidden>
+    <h2 id="pname"></h2>
+    <div class="cols">
+      <div>
+        <h3>Check &amp; flags</h3>
+        <ul id="flags" class="flags"></ul>
+        <h3>Extracted text <span class="meta">(edit freely; put each section heading on its own line)</span></h3>
+        <textarea id="edit" spellcheck="false"></textarea>
+        <div class="row btns">
+          <button id="apply" class="pri">Apply edits &amp; refresh preview</button>
+          <button id="reset" class="ghost">Restore extracted text</button>
+        </div>
+      </div>
+      <div>
+        <h3>Preview <span class="meta">(Calibri is used if installed; otherwise a similar font)</span></h3>
+        <div id="preview" class="preview"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.0.4/tesseract.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/docx-preview@0.3.2/dist/docx-preview.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/template-data.js"></script>
+<script src="js/mapper.js"></script>
+<script src="js/docx-builder.js"></script>
+<script src="js/pdf-builder.js"></script>
+<script src="js/extract.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
